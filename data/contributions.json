@@ -1,17 +1,17 @@
 {
   "username": "abhijeetmishra2104",
-  "generated_at": "2026-11-28T11:42:26Z",
+  "generated_at": "2026-11-29T11:54:21Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 807,
-  "active_days": 91,
+  "total_contributions": 831,
+  "active_days": 93,
   "avg_per_active_day": 8.9,
   "current_streak": {
-    "length": 3,
+    "length": 5,
     "start": "2026-11-25",
-    "end": "2026-11-27"
+    "end": "2026-11-29"
   },
   "longest_streak": {
     "length": 14,
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-11",
-      "total": 134
+      "total": 158
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1547,11 +1519,11 @@
     },
     {
       "date": "2026-11-25",
-      "count": 15
+      "count": 19
     },
     {
       "date": "2026-11-26",
-      "count": 9
+      "count": 14
     },
     {
       "date": "2026-11-27",
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-11-28",
-      "count": 0
+      "count": 9
+    },
+    {
+      "date": "2026-11-29",
+      "count": 6
     }
   ]
 }
